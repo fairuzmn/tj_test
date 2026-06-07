@@ -1,0 +1,1444 @@
+{
+  "data": [
+    {
+      "attributes": {
+        "bearing": 180,
+        "carriages": [],
+        "current_status": "IN_TRANSIT_TO",
+        "current_stop_sequence": null,
+        "direction_id": null,
+        "label": "1310",
+        "latitude": 42.33173,
+        "longitude": -71.06502,
+        "occupancy_status": null,
+        "revenue": "REVENUE",
+        "speed": null,
+        "updated_at": "2026-06-06T02:29:22-04:00"
+      },
+      "id": "y1310",
+      "links": {
+        "self": "/vehicles/y1310"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "Shuttle-Generic",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": null
+        },
+        "trip": {
+          "data": {
+            "id": "BL-49453892",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    },
+    {
+      "attributes": {
+        "bearing": null,
+        "carriages": [],
+        "current_status": "IN_TRANSIT_TO",
+        "current_stop_sequence": 12,
+        "direction_id": 1,
+        "label": "1874",
+        "latitude": 42.353798,
+        "longitude": -71.137074,
+        "occupancy_status": "MANY_SEATS_AVAILABLE",
+        "revenue": "REVENUE",
+        "speed": null,
+        "updated_at": "2026-06-06T02:29:29-04:00"
+      },
+      "id": "y1874",
+      "links": {
+        "self": "/vehicles/y1874"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "66",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": {
+            "id": "926",
+            "type": "stop"
+          }
+        },
+        "trip": {
+          "data": {
+            "id": "75257175",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    },
+    {
+      "attributes": {
+        "bearing": 0,
+        "carriages": [
+          {
+            "label": "3922",
+            "occupancy_percentage": null,
+            "occupancy_status": "NO_DATA_AVAILABLE"
+          }
+        ],
+        "current_status": "STOPPED_AT",
+        "current_stop_sequence": 310,
+        "direction_id": 0,
+        "label": "3922",
+        "latitude": 42.34027,
+        "longitude": -71.16688,
+        "occupancy_status": null,
+        "revenue": "REVENUE",
+        "speed": null,
+        "updated_at": "2026-06-06T02:29:29-04:00"
+      },
+      "id": "G-10162",
+      "links": {
+        "self": "/vehicles/G-10162"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "Green-B",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": {
+            "id": "70107",
+            "type": "stop"
+          }
+        },
+        "trip": {
+          "data": {
+            "id": "ADDED-1584315564",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    },
+    {
+      "attributes": {
+        "bearing": 301,
+        "carriages": [],
+        "current_status": "IN_TRANSIT_TO",
+        "current_stop_sequence": 32,
+        "direction_id": 1,
+        "label": "1210",
+        "latitude": 42.329057,
+        "longitude": -71.085098,
+        "occupancy_status": "MANY_SEATS_AVAILABLE",
+        "revenue": "REVENUE",
+        "speed": null,
+        "updated_at": "2026-06-06T02:29:37-04:00"
+      },
+      "id": "y1210",
+      "links": {
+        "self": "/vehicles/y1210"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "28",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": {
+            "id": "1148",
+            "type": "stop"
+          }
+        },
+        "trip": {
+          "data": {
+            "id": "75624110",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    },
+    {
+      "attributes": {
+        "bearing": 285,
+        "carriages": [],
+        "current_status": "STOPPED_AT",
+        "current_stop_sequence": 28,
+        "direction_id": 0,
+        "label": "1878",
+        "latitude": 42.354981,
+        "longitude": -71.181895,
+        "occupancy_status": "MANY_SEATS_AVAILABLE",
+        "revenue": "REVENUE",
+        "speed": null,
+        "updated_at": "2026-06-06T02:29:36-04:00"
+      },
+      "id": "y1878",
+      "links": {
+        "self": "/vehicles/y1878"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "57",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": {
+            "id": "986",
+            "type": "stop"
+          }
+        },
+        "trip": {
+          "data": {
+            "id": "75257164",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    },
+    {
+      "attributes": {
+        "bearing": 316,
+        "carriages": [],
+        "current_status": "IN_TRANSIT_TO",
+        "current_stop_sequence": 12,
+        "direction_id": 0,
+        "label": "2105",
+        "latitude": 42.399336,
+        "longitude": -71.032168,
+        "occupancy_status": "MANY_SEATS_AVAILABLE",
+        "revenue": "REVENUE",
+        "speed": null,
+        "updated_at": "2026-06-06T02:29:36-04:00"
+      },
+      "id": "y2105",
+      "links": {
+        "self": "/vehicles/y2105"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "111",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": {
+            "id": "5621",
+            "type": "stop"
+          }
+        },
+        "trip": {
+          "data": {
+            "id": "75607175",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    },
+    {
+      "attributes": {
+        "bearing": 315,
+        "carriages": [
+          {
+            "label": "3863",
+            "occupancy_percentage": null,
+            "occupancy_status": "NO_DATA_AVAILABLE"
+          },
+          {
+            "label": "3680",
+            "occupancy_percentage": null,
+            "occupancy_status": "NO_DATA_AVAILABLE"
+          }
+        ],
+        "current_status": "INCOMING_AT",
+        "current_stop_sequence": 560,
+        "direction_id": 0,
+        "label": "3863-3680",
+        "latitude": 42.32813,
+        "longitude": -71.23379,
+        "occupancy_status": null,
+        "revenue": "REVENUE",
+        "speed": 13.4,
+        "updated_at": "2026-06-06T02:29:35-04:00"
+      },
+      "id": "G-10209",
+      "links": {
+        "self": "/vehicles/G-10209"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "Green-D",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": {
+            "id": "70163",
+            "type": "stop"
+          }
+        },
+        "trip": {
+          "data": {
+            "id": "ADDED-1584316210",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    },
+    {
+      "attributes": {
+        "bearing": null,
+        "carriages": [],
+        "current_status": "IN_TRANSIT_TO",
+        "current_stop_sequence": 17,
+        "direction_id": 0,
+        "label": "1760",
+        "latitude": 42.361673,
+        "longitude": -71.097588,
+        "occupancy_status": "MANY_SEATS_AVAILABLE",
+        "revenue": "REVENUE",
+        "speed": null,
+        "updated_at": "2026-06-06T02:29:40-04:00"
+      },
+      "id": "y1760",
+      "links": {
+        "self": "/vehicles/y1760"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "1",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": {
+            "id": "101",
+            "type": "stop"
+          }
+        },
+        "trip": {
+          "data": {
+            "id": "75257167",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    },
+    {
+      "attributes": {
+        "bearing": 135,
+        "carriages": [
+          {
+            "label": "3629",
+            "occupancy_percentage": null,
+            "occupancy_status": "NO_DATA_AVAILABLE"
+          },
+          {
+            "label": "3886",
+            "occupancy_percentage": null,
+            "occupancy_status": "NO_DATA_AVAILABLE"
+          }
+        ],
+        "current_status": "STOPPED_AT",
+        "current_stop_sequence": 1,
+        "direction_id": 1,
+        "label": "3629-3886",
+        "latitude": 42.34018,
+        "longitude": -71.16709,
+        "occupancy_status": null,
+        "revenue": "REVENUE",
+        "speed": null,
+        "updated_at": "2026-06-06T02:29:05-04:00"
+      },
+      "id": "G-10024",
+      "links": {
+        "self": "/vehicles/G-10024"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "Green-B",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": {
+            "id": "70106",
+            "type": "stop"
+          }
+        },
+        "trip": {
+          "data": {
+            "id": "ADDED-1584316045",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    },
+    {
+      "attributes": {
+        "bearing": 225,
+        "carriages": [
+          {
+            "label": "3800",
+            "occupancy_percentage": null,
+            "occupancy_status": "NO_DATA_AVAILABLE"
+          },
+          {
+            "label": "3841",
+            "occupancy_percentage": null,
+            "occupancy_status": "NO_DATA_AVAILABLE"
+          }
+        ],
+        "current_status": "STOPPED_AT",
+        "current_stop_sequence": 440,
+        "direction_id": 0,
+        "label": "3800-3841",
+        "latitude": 42.33625,
+        "longitude": -71.14902,
+        "occupancy_status": null,
+        "revenue": "REVENUE",
+        "speed": null,
+        "updated_at": "2026-06-06T02:17:15-04:00"
+      },
+      "id": "G-10067",
+      "links": {
+        "self": "/vehicles/G-10067"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "Green-C",
+            "type": "route"
+          }
+        },
+        "stop": {
+          "data": {
+            "id": "70237",
+            "type": "stop"
+          }
+        },
+        "trip": {
+          "data": {
+            "id": "ADDED-1584316241",
+            "type": "trip"
+          }
+        }
+      },
+      "type": "vehicle"
+    }
+  ],
+  "included": [
+    {
+      "attributes": {
+        "color": "FFC72C",
+        "description": "Frequent Bus",
+        "direction_destinations": ["Harvard Square", "Nubian Station"],
+        "direction_names": ["Outbound", "Inbound"],
+        "fare_class": "Local Bus",
+        "listed_route": true,
+        "long_name": "Harvard Square - Nubian Station",
+        "short_name": "1",
+        "sort_order": 50010,
+        "text_color": "000000",
+        "type": 3
+      },
+      "id": "1",
+      "links": {
+        "self": "/routes/1"
+      },
+      "relationships": {
+        "agency": {
+          "data": {
+            "id": "1",
+            "type": "agency"
+          }
+        },
+        "line": {
+          "data": {
+            "id": "line-1",
+            "type": "line"
+          }
+        }
+      },
+      "type": "route"
+    },
+    {
+      "attributes": {
+        "address": null,
+        "at_street": "Sidney Street",
+        "description": null,
+        "latitude": 42.362988,
+        "location_type": 0,
+        "longitude": -71.099486,
+        "municipality": "Cambridge",
+        "name": "Massachusetts Ave @ Sidney St",
+        "on_street": "Massachusetts Avenue",
+        "platform_code": null,
+        "platform_name": null,
+        "vehicle_type": 3,
+        "wheelchair_boarding": 1
+      },
+      "id": "101",
+      "links": {
+        "self": "/stops/101"
+      },
+      "relationships": {
+        "facilities": {
+          "links": {
+            "related": "/facilities/?filter[stop]=101"
+          }
+        },
+        "parent_station": {
+          "data": null
+        },
+        "zone": {
+          "data": {
+            "id": "LocalBus",
+            "type": "zone"
+          }
+        }
+      },
+      "type": "stop"
+    },
+    {
+      "attributes": {
+        "color": "FFC72C",
+        "description": "Frequent Bus",
+        "direction_destinations": ["Woodlawn", "Haymarket Station"],
+        "direction_names": ["Outbound", "Inbound"],
+        "fare_class": "Local Bus",
+        "listed_route": true,
+        "long_name": "Woodlawn - Haymarket Station",
+        "short_name": "111",
+        "sort_order": 51110,
+        "text_color": "000000",
+        "type": 3
+      },
+      "id": "111",
+      "links": {
+        "self": "/routes/111"
+      },
+      "relationships": {
+        "agency": {
+          "data": {
+            "id": "1",
+            "type": "agency"
+          }
+        },
+        "line": {
+          "data": {
+            "id": "line-111",
+            "type": "line"
+          }
+        }
+      },
+      "type": "route"
+    },
+    {
+      "attributes": {
+        "address": null,
+        "at_street": "Shawmut Avenue",
+        "description": null,
+        "latitude": 42.329687,
+        "location_type": 0,
+        "longitude": -71.08613,
+        "municipality": "Boston",
+        "name": "Malcolm X Blvd @ Shawmut Ave",
+        "on_street": "Malcolm X Blvd",
+        "platform_code": null,
+        "platform_name": null,
+        "vehicle_type": 3,
+        "wheelchair_boarding": 1
+      },
+      "id": "1148",
+      "links": {
+        "self": "/stops/1148"
+      },
+      "relationships": {
+        "facilities": {
+          "links": {
+            "related": "/facilities/?filter[stop]=1148"
+          }
+        },
+        "parent_station": {
+          "data": null
+        },
+        "zone": {
+          "data": {
+            "id": "LocalBus",
+            "type": "zone"
+          }
+        }
+      },
+      "type": "stop"
+    },
+    {
+      "attributes": {
+        "color": "FFC72C",
+        "description": "Frequent Bus",
+        "direction_destinations": ["Mattapan Station", "Ruggles Station"],
+        "direction_names": ["Outbound", "Inbound"],
+        "fare_class": "Free",
+        "listed_route": true,
+        "long_name": "Mattapan Station - Ruggles Station",
+        "short_name": "28",
+        "sort_order": 50280,
+        "text_color": "000000",
+        "type": 3
+      },
+      "id": "28",
+      "links": {
+        "self": "/routes/28"
+      },
+      "relationships": {
+        "agency": {
+          "data": {
+            "id": "1",
+            "type": "agency"
+          }
+        },
+        "line": {
+          "data": {
+            "id": "line-28",
+            "type": "line"
+          }
+        }
+      },
+      "type": "route"
+    },
+    {
+      "attributes": {
+        "address": null,
+        "at_street": "Spruce Street",
+        "description": null,
+        "latitude": 42.399347,
+        "location_type": 0,
+        "longitude": -71.032062,
+        "municipality": "Chelsea",
+        "name": "Washington Ave @ Spruce St",
+        "on_street": "Washington Avenue",
+        "platform_code": null,
+        "platform_name": null,
+        "vehicle_type": 3,
+        "wheelchair_boarding": 1
+      },
+      "id": "5621",
+      "links": {
+        "self": "/stops/5621"
+      },
+      "relationships": {
+        "facilities": {
+          "links": {
+            "related": "/facilities/?filter[stop]=5621"
+          }
+        },
+        "parent_station": {
+          "data": null
+        },
+        "zone": {
+          "data": {
+            "id": "LocalBus",
+            "type": "zone"
+          }
+        }
+      },
+      "type": "stop"
+    },
+    {
+      "attributes": {
+        "color": "FFC72C",
+        "description": "Frequent Bus",
+        "direction_destinations": ["Watertown Yard", "Kenmore Station"],
+        "direction_names": ["Outbound", "Inbound"],
+        "fare_class": "Local Bus",
+        "listed_route": true,
+        "long_name": "Watertown Yard - Kenmore Station",
+        "short_name": "57",
+        "sort_order": 50570,
+        "text_color": "000000",
+        "type": 3
+      },
+      "id": "57",
+      "links": {
+        "self": "/routes/57"
+      },
+      "relationships": {
+        "agency": {
+          "data": {
+            "id": "1",
+            "type": "agency"
+          }
+        },
+        "line": {
+          "data": {
+            "id": "line-5757A",
+            "type": "line"
+          }
+        }
+      },
+      "type": "route"
+    },
+    {
+      "attributes": {
+        "color": "FFC72C",
+        "description": "Frequent Bus",
+        "direction_destinations": ["Harvard Square", "Nubian Station"],
+        "direction_names": ["Outbound", "Inbound"],
+        "fare_class": "Local Bus",
+        "listed_route": true,
+        "long_name": "Harvard Square - Nubian Station",
+        "short_name": "66",
+        "sort_order": 50660,
+        "text_color": "000000",
+        "type": 3
+      },
+      "id": "66",
+      "links": {
+        "self": "/routes/66"
+      },
+      "relationships": {
+        "agency": {
+          "data": {
+            "id": "1",
+            "type": "agency"
+          }
+        },
+        "line": {
+          "data": {
+            "id": "line-66",
+            "type": "line"
+          }
+        }
+      },
+      "type": "route"
+    },
+    {
+      "attributes": {
+        "address": null,
+        "at_street": null,
+        "description": "Boston College - Green Line - Park Street & North",
+        "latitude": 42.340149,
+        "location_type": 0,
+        "longitude": -71.167029,
+        "municipality": "Boston",
+        "name": "Boston College",
+        "on_street": null,
+        "platform_code": null,
+        "platform_name": "Park Street & North",
+        "vehicle_type": 0,
+        "wheelchair_boarding": 1
+      },
+      "id": "70106",
+      "links": {
+        "self": "/stops/70106"
+      },
+      "relationships": {
+        "facilities": {
+          "links": {
+            "related": "/facilities/?filter[stop]=70106"
+          }
+        },
+        "parent_station": {
+          "data": {
+            "id": "place-lake",
+            "type": "stop"
+          }
+        },
+        "zone": {
+          "data": {
+            "id": "RapidTransit",
+            "type": "zone"
+          }
+        }
+      },
+      "type": "stop"
+    },
+    {
+      "attributes": {
+        "address": null,
+        "at_street": null,
+        "description": "Boston College - Green Line - Exit Only",
+        "latitude": 42.34024,
+        "location_type": 0,
+        "longitude": -71.166849,
+        "municipality": "Boston",
+        "name": "Boston College",
+        "on_street": null,
+        "platform_code": null,
+        "platform_name": "Exit Only",
+        "vehicle_type": 0,
+        "wheelchair_boarding": 1
+      },
+      "id": "70107",
+      "links": {
+        "self": "/stops/70107"
+      },
+      "relationships": {
+        "facilities": {
+          "links": {
+            "related": "/facilities/?filter[stop]=70107"
+          }
+        },
+        "parent_station": {
+          "data": {
+            "id": "place-lake",
+            "type": "stop"
+          }
+        },
+        "zone": {
+          "data": {
+            "id": "RapidTransit",
+            "type": "zone"
+          }
+        }
+      },
+      "type": "stop"
+    },
+    {
+      "attributes": {
+        "address": null,
+        "at_street": null,
+        "description": "Woodland - Green Line - (D) Riverside",
+        "latitude": 42.333094,
+        "location_type": 0,
+        "longitude": -71.243659,
+        "municipality": "Newton",
+        "name": "Woodland",
+        "on_street": null,
+        "platform_code": null,
+        "platform_name": "Riverside",
+        "vehicle_type": 0,
+        "wheelchair_boarding": 1
+      },
+      "id": "70163",
+      "links": {
+        "self": "/stops/70163"
+      },
+      "relationships": {
+        "facilities": {
+          "links": {
+            "related": "/facilities/?filter[stop]=70163"
+          }
+        },
+        "parent_station": {
+          "data": {
+            "id": "place-woodl",
+            "type": "stop"
+          }
+        },
+        "zone": {
+          "data": {
+            "id": "RapidTransit",
+            "type": "zone"
+          }
+        }
+      },
+      "type": "stop"
+    },
+    {
+      "attributes": {
+        "address": null,
+        "at_street": null,
+        "description": "Cleveland Circle - Green Line - Exit Only",
+        "latitude": 42.336216,
+        "location_type": 0,
+        "longitude": -71.149201,
+        "municipality": "Boston",
+        "name": "Cleveland Circle",
+        "on_street": null,
+        "platform_code": null,
+        "platform_name": "Exit Only",
+        "vehicle_type": 0,
+        "wheelchair_boarding": 1
+      },
+      "id": "70237",
+      "links": {
+        "self": "/stops/70237"
+      },
+      "relationships": {
+        "facilities": {
+          "links": {
+            "related": "/facilities/?filter[stop]=70237"
+          }
+        },
+        "parent_station": {
+          "data": {
+            "id": "place-clmnl",
+            "type": "stop"
+          }
+        },
+        "zone": {
+          "data": {
+            "id": "RapidTransit",
+            "type": "zone"
+          }
+        }
+      },
+      "type": "stop"
+    },
+    {
+      "attributes": {
+        "bikes_allowed": 1,
+        "block_id": "C57-314",
+        "direction_id": 0,
+        "headsign": "Watertown Yard",
+        "name": "",
+        "revenue": "REVENUE",
+        "wheelchair_accessible": 1
+      },
+      "id": "75257164",
+      "links": {
+        "self": "/trips/75257164"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "57",
+            "type": "route"
+          }
+        },
+        "route_pattern": {
+          "data": {
+            "id": "57-_-0",
+            "type": "route_pattern"
+          }
+        },
+        "service": {
+          "data": {
+            "id": "BUS20262-hbc26fr1-Weekday-02",
+            "type": "service"
+          }
+        },
+        "shape": {
+          "data": {
+            "id": "570291",
+            "type": "shape"
+          }
+        }
+      },
+      "type": "trip"
+    },
+    {
+      "attributes": {
+        "bikes_allowed": 1,
+        "block_id": "C01-18",
+        "direction_id": 0,
+        "headsign": "Harvard",
+        "name": "",
+        "revenue": "REVENUE",
+        "wheelchair_accessible": 1
+      },
+      "id": "75257167",
+      "links": {
+        "self": "/trips/75257167"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "1",
+            "type": "route"
+          }
+        },
+        "route_pattern": {
+          "data": {
+            "id": "1-_-0",
+            "type": "route_pattern"
+          }
+        },
+        "service": {
+          "data": {
+            "id": "BUS20262-hbc26fr1-Weekday-02",
+            "type": "service"
+          }
+        },
+        "shape": {
+          "data": {
+            "id": "010154",
+            "type": "shape"
+          }
+        }
+      },
+      "type": "trip"
+    },
+    {
+      "attributes": {
+        "bikes_allowed": 1,
+        "block_id": "C66-320",
+        "direction_id": 1,
+        "headsign": "Nubian via Allston",
+        "name": "",
+        "revenue": "REVENUE",
+        "wheelchair_accessible": 1
+      },
+      "id": "75257175",
+      "links": {
+        "self": "/trips/75257175"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "66",
+            "type": "route"
+          }
+        },
+        "route_pattern": {
+          "data": {
+            "id": "66-6-1",
+            "type": "route_pattern"
+          }
+        },
+        "service": {
+          "data": {
+            "id": "BUS20262-hbc26fr1-Weekday-02",
+            "type": "service"
+          }
+        },
+        "shape": {
+          "data": {
+            "id": "660322",
+            "type": "shape"
+          }
+        }
+      },
+      "type": "trip"
+    },
+    {
+      "attributes": {
+        "bikes_allowed": 1,
+        "block_id": "G111-238",
+        "direction_id": 0,
+        "headsign": "Woodlawn",
+        "name": "",
+        "revenue": "REVENUE",
+        "wheelchair_accessible": 1
+      },
+      "id": "75607175",
+      "links": {
+        "self": "/trips/75607175"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "111",
+            "type": "route"
+          }
+        },
+        "route_pattern": {
+          "data": {
+            "id": "111-5-0",
+            "type": "route_pattern"
+          }
+        },
+        "service": {
+          "data": {
+            "id": "BUS20262-hbg26fr1-Weekday-02",
+            "type": "service"
+          }
+        },
+        "shape": {
+          "data": {
+            "id": "1110262",
+            "type": "shape"
+          }
+        }
+      },
+      "type": "trip"
+    },
+    {
+      "attributes": {
+        "bikes_allowed": 1,
+        "block_id": "S28-26",
+        "direction_id": 1,
+        "headsign": "Ruggles",
+        "name": "",
+        "revenue": "REVENUE",
+        "wheelchair_accessible": 1
+      },
+      "id": "75624110",
+      "links": {
+        "self": "/trips/75624110"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "28",
+            "type": "route"
+          }
+        },
+        "route_pattern": {
+          "data": {
+            "id": "28-_-1",
+            "type": "route_pattern"
+          }
+        },
+        "service": {
+          "data": {
+            "id": "BUS20262-hbs26fw1-Weekday-02",
+            "type": "service"
+          }
+        },
+        "shape": {
+          "data": {
+            "id": "280212",
+            "type": "shape"
+          }
+        }
+      },
+      "type": "trip"
+    },
+    {
+      "attributes": {
+        "address": null,
+        "at_street": "Islington Street",
+        "description": null,
+        "latitude": 42.353347,
+        "location_type": 0,
+        "longitude": -71.136687,
+        "municipality": "Boston",
+        "name": "Brighton Ave @ Cambridge St",
+        "on_street": "Brighton Avenue",
+        "platform_code": null,
+        "platform_name": null,
+        "vehicle_type": 3,
+        "wheelchair_boarding": 1
+      },
+      "id": "926",
+      "links": {
+        "self": "/stops/926"
+      },
+      "relationships": {
+        "facilities": {
+          "links": {
+            "related": "/facilities/?filter[stop]=926"
+          }
+        },
+        "parent_station": {
+          "data": null
+        },
+        "zone": {
+          "data": {
+            "id": "LocalBus",
+            "type": "zone"
+          }
+        }
+      },
+      "type": "stop"
+    },
+    {
+      "attributes": {
+        "address": null,
+        "at_street": "Hibbard Road",
+        "description": null,
+        "latitude": 42.35483,
+        "location_type": 0,
+        "longitude": -71.181197,
+        "municipality": "Newton",
+        "name": "Tremont St @ Hibbard Rd",
+        "on_street": "Tremont Street",
+        "platform_code": null,
+        "platform_name": null,
+        "vehicle_type": 3,
+        "wheelchair_boarding": 1
+      },
+      "id": "986",
+      "links": {
+        "self": "/stops/986"
+      },
+      "relationships": {
+        "facilities": {
+          "links": {
+            "related": "/facilities/?filter[stop]=986"
+          }
+        },
+        "parent_station": {
+          "data": null
+        },
+        "zone": {
+          "data": {
+            "id": "LocalBus",
+            "type": "zone"
+          }
+        }
+      },
+      "type": "stop"
+    },
+    {
+      "attributes": {
+        "bikes_allowed": 0,
+        "block_id": null,
+        "direction_id": 0,
+        "headsign": "Boston College",
+        "name": "",
+        "revenue": "REVENUE",
+        "wheelchair_accessible": 1
+      },
+      "id": "ADDED-1584315564",
+      "links": {
+        "self": "/trips/ADDED-1584315564"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "Green-B",
+            "type": "route"
+          }
+        },
+        "route_pattern": {
+          "data": {
+            "id": "Green-B-812-0",
+            "type": "route_pattern"
+          }
+        },
+        "service": {
+          "data": null
+        },
+        "shape": {
+          "data": {
+            "id": "canonical-8000013",
+            "type": "shape"
+          }
+        }
+      },
+      "type": "trip"
+    },
+    {
+      "attributes": {
+        "bikes_allowed": 0,
+        "block_id": null,
+        "direction_id": 0,
+        "headsign": "Riverside",
+        "name": "",
+        "revenue": "REVENUE",
+        "wheelchair_accessible": 1
+      },
+      "id": "ADDED-1584316210",
+      "links": {
+        "self": "/trips/ADDED-1584316210"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "Green-D",
+            "type": "route"
+          }
+        },
+        "route_pattern": {
+          "data": {
+            "id": "Green-D-855-0",
+            "type": "route_pattern"
+          }
+        },
+        "service": {
+          "data": null
+        },
+        "shape": {
+          "data": {
+            "id": "canonical-8000008",
+            "type": "shape"
+          }
+        }
+      },
+      "type": "trip"
+    },
+    {
+      "attributes": {
+        "bikes_allowed": 0,
+        "block_id": null,
+        "direction_id": 0,
+        "headsign": "Cleveland Circle",
+        "name": "",
+        "revenue": "REVENUE",
+        "wheelchair_accessible": 1
+      },
+      "id": "ADDED-1584316241",
+      "links": {
+        "self": "/trips/ADDED-1584316241"
+      },
+      "relationships": {
+        "route": {
+          "data": {
+            "id": "Green-C",
+            "type": "route"
+          }
+        },
+        "route_pattern": {
+          "data": {
+            "id": "Green-C-832-0",
+            "type": "route_pattern"
+          }
+        },
+        "service": {
+          "data": null
+        },
+        "shape": {
+          "data": {
+            "id": "canonical-8000006",
+            "type": "shape"
+          }
+        }
+      },
+      "type": "trip"
+    },
+    {
+      "attributes": {
+        "color": "00843D",
+        "description": "Rapid Transit",
+        "direction_destinations": ["Boston College", "Government Center"],
+        "direction_names": ["West", "East"],
+        "fare_class": "Rapid Transit",
+        "listed_route": true,
+        "long_name": "Green Line B",
+        "short_name": "B",
+        "sort_order": 10032,
+        "text_color": "FFFFFF",
+        "type": 0
+      },
+      "id": "Green-B",
+      "links": {
+        "self": "/routes/Green-B"
+      },
+      "relationships": {
+        "agency": {
+          "data": {
+            "id": "1",
+            "type": "agency"
+          }
+        },
+        "line": {
+          "data": {
+            "id": "line-Green",
+            "type": "line"
+          }
+        }
+      },
+      "type": "route"
+    },
+    {
+      "attributes": {
+        "color": "00843D",
+        "description": "Rapid Transit",
+        "direction_destinations": ["Cleveland Circle", "Government Center"],
+        "direction_names": ["West", "East"],
+        "fare_class": "Rapid Transit",
+        "listed_route": true,
+        "long_name": "Green Line C",
+        "short_name": "C",
+        "sort_order": 10033,
+        "text_color": "FFFFFF",
+        "type": 0
+      },
+      "id": "Green-C",
+      "links": {
+        "self": "/routes/Green-C"
+      },
+      "relationships": {
+        "agency": {
+          "data": {
+            "id": "1",
+            "type": "agency"
+          }
+        },
+        "line": {
+          "data": {
+            "id": "line-Green",
+            "type": "line"
+          }
+        }
+      },
+      "type": "route"
+    },
+    {
+      "attributes": {
+        "color": "00843D",
+        "description": "Rapid Transit",
+        "direction_destinations": ["Riverside", "Union Square"],
+        "direction_names": ["West", "East"],
+        "fare_class": "Rapid Transit",
+        "listed_route": true,
+        "long_name": "Green Line D",
+        "short_name": "D",
+        "sort_order": 10034,
+        "text_color": "FFFFFF",
+        "type": 0
+      },
+      "id": "Green-D",
+      "links": {
+        "self": "/routes/Green-D"
+      },
+      "relationships": {
+        "agency": {
+          "data": {
+            "id": "1",
+            "type": "agency"
+          }
+        },
+        "line": {
+          "data": {
+            "id": "line-Green",
+            "type": "line"
+          }
+        }
+      },
+      "type": "route"
+    },
+    {
+      "attributes": {
+        "color": "FFC72C",
+        "description": "Rail Replacement Bus",
+        "direction_destinations": [null, null],
+        "direction_names": [null, null],
+        "fare_class": "Free",
+        "listed_route": false,
+        "long_name": "",
+        "short_name": "Shuttle",
+        "sort_order": 61910,
+        "text_color": "000000",
+        "type": 3
+      },
+      "id": "Shuttle-Generic",
+      "links": {
+        "self": "/routes/Shuttle-Generic"
+      },
+      "relationships": {
+        "agency": {
+          "data": {
+            "id": "1",
+            "type": "agency"
+          }
+        },
+        "line": {
+          "data": null
+        }
+      },
+      "type": "route"
+    }
+  ],
+  "jsonapi": {
+    "version": "1.0"
+  },
+  "links": {
+    "first": "https://api-v3.mbta.com/vehicles?include=trip%2Cstop%2Croute&page[limit]=10&page[offset]=0",
+    "last": "https://api-v3.mbta.com/vehicles?include=trip%2Cstop%2Croute&page[limit]=10&page[offset]=30",
+    "next": "https://api-v3.mbta.com/vehicles?include=trip%2Cstop%2Croute&page[limit]=10&page[offset]=10"
+  }
+}
